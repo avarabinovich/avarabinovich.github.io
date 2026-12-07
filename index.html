@@ -1,52 +1,273 @@
-<html>
-  
+
+<!DOCTYPE html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ava Rabinovich | Portfolio</title>
 
-  <title>Ava Rabinovich Github Page</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #fffaf8;
+            font-family: 'Poppins', sans-serif;
+            color: #403539;
+            margin: 0;
+        }
+
+        .navbar {
+            background-color: #f8dfe4;
+            padding: 22px 5%;
+        }
+
+        .navbar-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 25px;
+            font-weight: 600;
+            color: #403539;
+        }
+
+        .nav-link {
+            font-size: 14px;
+            color: #403539;
+        }
+
+        .nav-link:hover {
+            color: #a65d75;
+        }
+
+        .hero {
+            max-width: 1100px;
+            margin: auto;
+            padding: 80px 25px;
+        }
+
+        .welcome {
+            color: #a65d75;
+            font-size: 12px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(48px, 7vw, 76px);
+            color: #403539;
+            margin: 15px 0;
+        }
+
+        .subtitle {
+            color: #a65d75;
+            font-size: 19px;
+            margin-bottom: 20px;
+        }
+
+        .intro {
+            font-size: 16px;
+            line-height: 1.9;
+            max-width: 500px;
+        }
+
+        .profile-photo {
+            width: 100%;
+            max-width: 340px;
+            height: auto;
+            border-radius: 16px;
+            box-shadow: 15px 15px 0 #f3d5dd;
+        }
+
+        .primary-button {
+            display: inline-block;
+            background-color: #a65d75;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin: 10px 10px 10px 0;
+        }
+
+        .secondary-button {
+            display: inline-block;
+            border: 1px solid #a65d75;
+            color: #a65d75;
+            padding: 12px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+
+        .primary-button:hover {
+            background-color: #85475c;
+            color: white;
+        }
+
+        .secondary-button:hover {
+            background-color: #f8dfe4;
+            color: #403539;
+        }
+
+        .portfolio-section {
+            background-color: white;
+            padding: 60px 25px;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .portfolio-card {
+            display: block;
+            background-color: #fcf0f3;
+            border: 1px solid #f0dce2;
+            border-radius: 12px;
+            padding: 30px 20px;
+            text-align: center;
+            text-decoration: none;
+            color: #403539;
+            height: 100%;
+            transition: 0.3s;
+        }
+
+        .portfolio-card:hover {
+            transform: translateY(-5px);
+            background-color: #f8dfe4;
+            color: #403539;
+        }
+
+        .portfolio-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 23px;
+            margin-bottom: 12px;
+        }
+
+        .portfolio-card p {
+            font-size: 13px;
+            margin-bottom: 0;
+        }
+
+        footer {
+            background-color: #f8dfe4;
+            text-align: center;
+            padding: 25px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 767px) {
+            .hero {
+                padding: 45px 25px;
+                text-align: center;
+            }
+
+            .intro {
+                margin: auto;
+            }
+
+            .profile-photo {
+                margin-top: 35px;
+                max-width: 270px;
+            }
+
+            .navbar {
+                justify-content: center;
+            }
+        }
+    </style>
 </head>
 
-  <body>
+<body>
 
 <header>
-  <nav class="navbar navbar-expand-lg" style="background-color: #f8d7da;">
-    <div class="container-fluid">
-      <a class="navbar-brand" href="index.html">Ava Rabinovich</a>
+    <nav class="navbar">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Ava Rabinovich</a>
 
-<div class="navbar-nav flex-row flex-wrap gap-3">        <a class="nav-link" href="about/index.html">About</a>
-        <a class="nav-link" href="work/index.html">Published Work</a>
-        <a class="nav-link" href="assignments/index.html">Assignments</a>
-        <a class="nav-link" href="final/index.html">Final Project</a>
-      </div>
-    </div>
-  </nav>
+            <div class="navbar-nav flex-row flex-wrap gap-3">
+                <a class="nav-link" href="about/index.html">About</a>
+                <a class="nav-link" href="work/index.html">Published Work</a>
+                <a class="nav-link" href="assignments/index.html">Assignments</a>
+                <a class="nav-link" href="final/index.html">Final Project</a>
+            </div>
+        </div>
+    </nav>
 </header>
 
-   <main class="container-fluid">
-  <div class="row">
-<div class="col-12 col-md-6">
-    <h1>Welcome to Ava's Page</h1>
-    
-<p>This is a project for my JNL 221 Class!</p> 
+<main>
 
-</div>
-<div class="col-12 col-md-6">
-  <img src="avarabinovich.JPG" alt="Photo of Ava Rabinovich" width="300" height="400"
-    
+    <section class="hero">
+        <div class="row align-items-center g-5">
 
-    <ul>
-    <li><a href="https://www.linkedin.com/in/avarabinovich/" target="_blank">LinkedIn</a></li>
-    </ul> 
-    
+            <div class="col-12 col-md-7">
+                <p class="welcome">Welcome to my portfolio</p>
+
+                <h1>Hi, I'm Ava.</h1>
+
+                <p class="subtitle">Advertising Strategy &amp; Marketing</p>
+
+                <p class="intro">
+                    I'm a student at Syracuse University's S.I. Newhouse School of Public Communications with a passion for storytelling, brand strategy and audience engagement. Explore my work, academic projects and experiences as I continue to grow as a communications professional.
+                </p>
+
+                <a class="primary-button" href="work/index.html">Explore My Work</a>
+
+                <a class="secondary-button" href="https://www.linkedin.com/in/avarabinovich/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+
+            <div class="col-12 col-md-5 text-center">
+                <img src="avarabinovich.JPG" alt="Photo of Ava Rabinovich" class="profile-photo">
+            </div>
+
         </div>
-  </div>
+    </section>
+
+    <section class="portfolio-section">
+        <div class="container">
+
+            <h2>Explore My Portfolio</h2>
+
+            <div class="row g-4">
+
+                <div class="col-12 col-md-6 col-lg-3">
+                    <a class="portfolio-card" href="about/index.html">
+                        <h3>About Me</h3>
+                        <p>Get to know me and my background.</p>
+                    </a>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3">
+                    <a class="portfolio-card" href="work/index.html">
+                        <h3>Published Work</h3>
+                        <p>Explore my stories and creative projects.</p>
+                    </a>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3">
+                    <a class="portfolio-card" href="assignments/index.html">
+                        <h3>Assignments</h3>
+                        <p>A collection of my academic work.</p>
+                    </a>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3">
+                    <a class="portfolio-card" href="final/index.html">
+                        <h3>Final Project</h3>
+                        <p>The City That Never Sleeps.</p>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
 </main>
 
-  </body> 
-  
-  </html> 
+<footer>
+    Ava Rabinovich | Syracuse University
+</footer>
+
+</body>
+</html>
