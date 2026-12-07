@@ -103,3 +103,12 @@ img {
         padding: 12px;
     }
 }
+.site-footer {
+    background-color: #f8dfe4;
+    color: #403539;
+    text-align: center;
+    padding: 18px;
+    margin-top: 50px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+}
