@@ -112,3 +112,12 @@ img {
     font-family: 'Poppins', sans-serif;
     font-size: 12px;
 }
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
